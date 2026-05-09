@@ -10,3 +10,11 @@ Do not use the OOP as a template for how to use OOP as this is most likely the i
 
 Warning: I have added exit when the program ends. If you don't want that, you can remove it or replace it with something else. You can import sys and use sys.exit instead.
 
+## GUI Version
+
+This project now includes a simple graphical user interface using Python's built-in tkinter library.
+
+To run the GUI version:
+
+```bash
+python gui.py
